@@ -6,5 +6,7 @@ jobs:
     steps:
       - name: demo pipeline
         run: echo "This is demo pipeline"
+      - name: check user details
+        run: "GitHub user: ${{github.actor}}"
         
   
